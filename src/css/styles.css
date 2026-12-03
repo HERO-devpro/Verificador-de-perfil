@@ -11,6 +11,9 @@
   --card: hsl(0, 0%, 100%);
   --primary: hsl(222.2, 47.4%, 11.2%);
   --primary-foreground: hsl(210, 40%, 98%);
+  --accent: #a855f7;
+  --surface: #fafafa;
+  --label: #52525b;
   
   --spacing-xs: 0.5rem;
   --spacing-sm: 0.75rem;
@@ -141,6 +144,3 @@ main {
   box-shadow: var(--shadow-sm);
 }
 
-.container .profile-results.hide {
-  display: none;
-}
